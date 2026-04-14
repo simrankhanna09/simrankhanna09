@@ -1,76 +1,104 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Simran Khanna
-=====================================================================================================================================
+<h1 align="center">Hi, I am Simran Khanna</h1>
 
-### CSE Student focused on Java (DSA), Java Spring & SpringBoot, Prompt Engineering & Generative AI
-
-I’m a third-year CSE student at Chandigarh University, passionate about problem-solving and emerging tech. I’ve built strong skills in HTML, CSS, JavaScript, React.js, Node.js, MySQL, and Java (DSA).
-
-Lately, I’m exploring **Prompt Engineering and Generative AI**, aiming to create smarter and more human-like tech experiences.
-
-I’ve held leadership roles like **Class Representative**, where I improved team coordination and communication. I'm also known for being kind, helpful, and always eager to collaborate.
-
-Some of my notable projects include:
-- 🚨 SERN-based **Disaster Management System**
-- 🌊 **Flood Detection System**
-- 🧪 **Self-Healing Concrete** (Patent filed, research co-author)
-
-I'm always excited to build, learn, and contribute to meaningful innovations. Let’s connect and grow together!
-
----
-
-### 🚀 About Me
-
-- 🌍  I'm based in India  
-- ✉️  You can contact me at [khanna.simran.900@gmail.com](mailto:khanna.simran.900@gmail.com)  
-- 🧠  I'm currently learning **Java (DSA)**, **Swift (iOS Development)**, and **Prompt Engineering + Generative AI**  
-- ⚡  I've actively participated in multiple hackathons and love working on creative real-world solutions  
-- 💖  Big fan of Python for automation, data, and rapid prototyping  
-
----
-
-### 🛠️ Skills
-
-<p align="left">
-  <a href="https://www.oracle.com/java/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-  <a href="https://developer.apple.com/swift/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" /></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-  <a href="https://www.figma.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-  <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-  <a href="https://vitejs.dev/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" /></a>
-  <a href="https://expressjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Software+Engineer;Generative+AI+%26+Prompt+Engineering;Java+%7C+Spring+Boot;React+%7C+Node.js" alt="Simran Khanna Software Engineer" />
 </p>
 
+<div align="center">
+  <a href="https://github.com/Simss9">
+    <img src="https://komarev.com/ghpvc/?username=Simss9&label=Profile%20views&color=0e75b6&style=flat-square" alt="Simran Khanna Profile Views" />
+  </a>
+</div>
+
 ---
 
-### 🔗 Connect with me
+### About Me
 
-<p align="left">
-  <a href="https://github.com/Simss9" target="_blank">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" />
-  </a>
+I am a Computer Science student and Software Engineer based in India. I focus on backend development using Java and Spring Boot, and I am highly interested in Generative AI and Prompt Engineering. I am passionate about building solutions that make a difference, and I am always looking for opportunities to learn, grow, and contribute to meaningful projects in tech and research.
+
+**I am :** Software Engineer, Java Backend Developer, Spring Boot developer, React Engineer , MySQL Engineer, Doing Data Structures and Algorithms Daily, Prompt Engineer, Generative AI Engineer, Frontend Developer , Full Stack developer.
+
+---
+
+### Projects & Work
+
+Here are some of the main projects I have built, including full-stack web applications and research initiatives:
+
+* **[Rental Car System](https://github.com/simrankhanna09/rental-car-system-react-mysql-javaBackend-advancedProject)**
+  An advanced web application built with a Java Spring Boot backend, a React frontend, and a MySQL database to manage car rentals.
+* **[Disaster Management System (Frontend)](https://github.com/simrankhanna09/disaster-management-system-frontend)**
+  A React-based frontend interface designed to help users quickly report and view data during emergencies.
+* **[Daily LeetCode Solutions](https://github.com/simrankhanna09/leetcode_solution)**
+  A repository of my daily coding solutions. This is how I practice and improve my Data Structures and Algorithms skills.
+* **Flood Detection System**
+  A hardware and software system focused on early detection of water levels and alert mechanisms to warn people before floods happen.
+* **Self-Healing Concrete**
+  A research-based innovation for construction. A patent has been filed for this, and I co-authored a research paper highlighting its real-world use to make buildings last longer.
+
+---
+
+### Licenses & Certifications
+
+* **Design and Analyze Secure Networked Systems** — University of Colorado (Issued Feb 2026)
+* **Prompt Engineering for ChatGPT** — Vanderbilt University (Issued Jul 2025)
+* **Spring and Angular Full Stack Developer** — Infosys Springboard (Issued Jul 2025)
+* **Data Structures** — University of California San Diego (Issued May 2025)
+* **SQL: A Practical Introduction for Querying Databases** — IBM (Issued Feb 2025)
+* **5G Network Fundamentals** — Institut Mines-Telecom (Issued Feb 2025)
+* **Blockchain and its Applications** — NPTEL, IIT Kharagpur (Issued Jan 2025)
+
+---
+
+### Technical Skills
+
+<div align="center">
+  <p><strong>Backend & Databases</strong></p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,mysql,python&perline=8" alt="Backend Stack" />
+  <br><br>
+  <p><strong>Frontend & Design</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,js,swift,tailwind,vite,html,css,figma,photoshop&perline=9" alt="Frontend Stack" />
+</div>
+
+---
+
+### GitHub & Code Analytics
+
+<div align="center">
+  <table style="border: none; background-color: transparent;">
+    <tr>
+      <td colspan="2" align="center">
+        <a href="https://leetcode.com/u/Simran_Khanna/">
+          <img src="https://leetcard.jacoblin.cool/Simran_Khanna?theme=dark&font=Fira%20Code&ext=activity" alt="LeetCode Stats" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/simrankhanna09">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=simrankhanna09&theme=tokyonight" alt="GitHub Stats" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/simrankhanna09">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=simrankhanna09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+<h3 align="center">Connect With Me</h3>
+
+<div align="center">
   <a href="https://www.linkedin.com/in/simran-khanna-24281b288" target="_blank">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
----
-
-### 📊 My GitHub Stats
-
-<p align="left">
-  <a href="https://github.com/Simss9">
-    <img src="https://github-readme-stats.vercel.app/api?username=Simss9&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="GitHub Stats" />
+  <a href="https://github.com/simrankhanna09" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/Simss9">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Simss9&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
+  <a href="mailto:khanna.simran.900@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
+</div>
